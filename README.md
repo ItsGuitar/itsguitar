@@ -53,7 +53,7 @@ I'm diving deep into machine learning and data science—exploring algorithms, b
 
 ## 🤝 Let's Connect
 
-- �💼 [LinkedIn](https://www.linkedin.com/in/sivikom-nokham-2b79b7368/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/sivikom-nokham-2b79b7368/)
 - 📧 Email: sivikom.n@gmail.com
 
 ---
