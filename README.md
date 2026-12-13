@@ -8,12 +8,12 @@ Computer Engineering student at **Chulalongkorn University** (CU Intania 107 | C
 
 Graduated from **Debsirin Samutprakan School** in 2023.
 
-I'm diving deep into machine learning and data science—exploring algorithms, building models, and uncovering insights from data. I'm all about the interesting ML problems, not the typical software engineering stuff.
+I'm diving deep into machine learning and data science-exploring algorithms, building models, and uncovering insights from data. I'm all about the interesting ML problems, not the typical software engineering stuff.
 
 ## 🎓 Teaching & Mentoring Experience
 
-- **Algorithmics School of Programming** — Programming Instructor
-- **Pixelmath Academy** — Instructor & Lead Problem Setter
+- **Algorithmics School of Programming** - Programming Instructor
+- **Pixelmath Academy** - Instructor & Lead Problem Setter
 - **Teaching Assistant**
 	- 2110215 Programming Methodology (CP) (2024/1)
 	- 2110101 Computer Programming (2024/2)
